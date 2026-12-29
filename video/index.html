@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>StockGo — vídeo explicativo</title>
+<script>
+  // Botão «Guia» do app: abre esta página com ?l=<idioma>.
+  // Vídeo de cada idioma no YouTube. Idioma sem vídeo ainda: o português.
+  var videos = {
+    pt: 'Hege0ZpyzcY'
+  };
+  var lang = new URLSearchParams(location.search).get('l') || 'pt';
+  var id = videos[lang] || videos.pt;
+  location.replace('https://www.youtube.com/watch?v=' + id);
+</script>
+<style>
+  body{font-family:sans-serif;text-align:center;padding:60px 20px;color:#1b1b1b}
+  a{display:inline-block;background:#1565c0;color:#fff;padding:14px 28px;border-radius:10px;text-decoration:none;font-size:1.2em}
+</style>
+</head>
+<body>
+<p><a href="https://www.youtube.com/watch?v=Hege0ZpyzcY">▶ StockGo</a></p>
+</body>
+</html>
